@@ -66,4 +66,12 @@ Here you can change which boss you are fighting, which affects its armor and cre
 
 You may also change the minimum and maximum amount of time you would like the encounter to last. These values are in **milliseconds**, so if you want to input 2 minutes, you would have to set it to 12000 (2 minutes * 60 seconds * 1000 milliseconds). Each simulation will then last for a randomly determined amount between the two values you input. You may set the minimum and maximum duration to the same amount to eliminate duration variance.
 
-Lastly, you can change the amount of simulations that are performed by changing the value in the _Simulations_ field. The higher you set this number to, the more simulations will be performed, which will make the results more accurate, but your computer will need more time to complete the total simulation. 10,000 is a good starting point for quickly comparing items and gauging your character's strength, but if you want to compare different items in detail, we recommend you set it to a minimum of 20,000, with 30,000 being recommended.
+Lastly, you can change the amount of simulations that are performed. The higher you set this number to, the more simulations will be performed, which will make the results more accurate, but your computer will need more time to complete the total simulation. 10,000 is a good starting point for quickly comparing items and gauging your character's strength, but if you want to compare different items in detail, we recommend you set it to a minimum of 20,000, with 30,000 being ideal.
+
+## Changing Multiple Gems
+
+If you click on the buttons with the triple dots under the _Gems_ section, the following window will open up.
+
+![Changing Multiple Gems](https://i.imgur.com/r3GfKRd.png)
+
+If you double click on a gem in this window, that gem will be applied to every socket of that color in every item that you have not explicitly already set a gem for, through the [Gems](https://github.com/TheSorm/RetSim/wiki/Configuring-the-Sim#changing-gems) interface.
