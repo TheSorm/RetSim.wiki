@@ -1,5 +1,3 @@
-# Installation
-
 You can always grab the latest version of the sim on our [Releases page](https://github.com/TheSorm/RetSim/releases/tag/release).
 
 Scroll down until you get to the "Assets" section, and click on the version appropriate for your operation system.
