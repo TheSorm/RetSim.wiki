@@ -14,7 +14,7 @@ Click on the version appropriate for your operating system (most likely `x64`) u
 
 ![Installing WebView2 Runtime](https://i.imgur.com/ip85wBP.png)
 
-## What is WebView2 & why do I need it?
+### What is WebView2 & why do I need it?
 
 WebView2 is a framework for rendering web pages inside an application. It normally comes installed on your Windows 10 / 11 PC alongside Microsoft Edge, so you might need to install it separately if you're on an older version of Windows or opted to uninstall Edge.
 
