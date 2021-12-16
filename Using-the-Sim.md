@@ -49,9 +49,24 @@ Some things to note about this feature:
 
 # Stat Weights
 
-The sim can help you get your stat weights for your currently selected gear -- meaning the amount of DPS you get per 1 point of each stat.
+The sim can help you get your stat weights for your currently selected gear -- meaning the relative value of each stat.
 
 In order to use this feature, click the **Stat Weights** tab on the top left side of your screen.
 
 ![Stat Weights](https://i.imgur.com/SzDLIwr.png)
 
+Like with the [Sim Gear DPS](https://github.com/TheSorm/RetSim/wiki/Using-the-Sim#sim-gear-dps) feature, you can select which stats you want to calculate by ticking and unticking the checkboxes next to the stat's name, or by quickly selecting and deselecting all of them via the checkbox on the top left side of the tab.
+
+![Selecting Stats](https://i.imgur.com/8tNxrqv.png)
+
+After you have selected the stats you want to generate weights for, click the **Sim Stat Weights** button on the bottom right of the screen to begin the simulation. After it is done, the DPS delta and stat / DPS value of each stat will be listed in the columns on the right side of the screen.
+
+![Stat Weight Results](https://i.imgur.com/p55ZV2V.png)
+
+The DPS Delta column shows how much DPS your character gained by having +1 in that stat. The Stat / DPS column shows how much of that stat it takes to gain 1 DPS.
+
+Some things to note about this feature: 
+
+* This feature works by running a test simulation to calculate your base damage. Then, for each stat you have selected, it repeats the same simulation as if you had a certain bonus amount to that stat.
+* The sim will run the amount of simulations that you specified in the [Settings tab](https://github.com/TheSorm/RetSim/wiki/Configuring-the-Sim#changing-encounter-settings) for each stat. If you set it to 10,000 simulations and selected 8 stats, it will run 80,000 simulations total, which may take time.
+* The relative DPS value of stats can be very small, meaning this feature is **very** prone to variance between fights, caused by crits, dodged attacks, etc. For that reason we recommend that you set the [simulation count](https://github.com/TheSorm/RetSim/wiki/Configuring-the-Sim#changing-encounter-settings) setting to a higher amount than normal in order to get more accurate results. A minimum of 20,000 is recommended, and up to 50,000 can help give you more clear results.
