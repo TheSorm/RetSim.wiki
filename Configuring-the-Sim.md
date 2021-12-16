@@ -38,7 +38,7 @@ To change out gems in a socket, double click the socket's color, which will open
 
 Once on this screen, you can double click any gem of your choice to insert it into your selected socket, or the X icon on the top right of the window to close it if you opened it by mistake.
 
-For the sake of convenience, the sim has a way to change multiple gems at once, which will be detailed in the Settings section.
+For the sake of convenience, the sim has a way to change multiple gems at once, which will be detailed in the [Settings](https://github.com/TheSorm/RetSim/wiki/Configuring-the-Sim#settings) section.
 
 # Settings
 
