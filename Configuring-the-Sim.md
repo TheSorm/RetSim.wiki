@@ -1,10 +1,10 @@
+# Gear
+
 When you first run the sim, you will be greeted by a screen like this.
 
 This is the **Gear** tab, where you can change your character's gear -- their equipment, enchants and gems.
 
-# Gear
-
-## Changing equipment
+## Changing Equipment
 
 ![Sim Start Page](https://i.imgur.com/LJSfomZ.png)
 
@@ -14,7 +14,7 @@ You can change your equipment by clicking on the item you want your character to
 
 If you click your mouse's middle button while hovering over any item, the sim will open that item's Wowhead page.
 
-## Changing enchants
+## Changing Enchants
 
 By default, your character will have best-in-slot enchants.
 
@@ -22,7 +22,7 @@ You can switch enchants for each slot by navigating to that slot's tab and selec
 
 ![Changing Enchants](https://i.imgur.com/JI6n5U3.png)
 
-## Changing gems
+## Changing Gems
 
 By default, your character will have some reasonable gems in each socket of each item.
 
@@ -36,7 +36,7 @@ To change out gems in a socket, double click the socket's color, which will open
 
 ![Changing Gems](https://i.imgur.com/7biTajp.png)
 
-Once on this screen, you can double click any gem of your choice to insert it into your selected socket, or the X icon on the top right of the window to close it if you opened it by mistake.
+Once on this screen, you can double click any gem of your choice to insert it into your selected socket. If you opened the Gems window by mistake, you can click on the X icon on the top right to close it without changing gems.
 
 For the sake of convenience, the sim has a way to change multiple gems at once, which will be detailed in the [Settings](https://github.com/TheSorm/RetSim/wiki/Configuring-the-Sim#settings) section.
 
@@ -46,3 +46,24 @@ Next, click on "Settings" on the top right. This will take you to a screen that 
 
 ![Settings tab](https://i.imgur.com/Lu4vzEn.png)
 
+Here you can change various things about your character, such as their race, talents and buffs. 
+
+## Changing Phases
+
+By ticking and unticking the checkboxes under the _Phases_ section on the top side of the **Settings** tab, you can change which items will be shown in the [Gear](https://github.com/TheSorm/RetSim/wiki/Configuring-the-Sim#gear) tab.
+
+![Changing Phases](https://i.imgur.com/3Wwb7Ko.png)
+
+If you deselect a phase and you have items from that phase equipped, those items will be unequipped. You will need to select a different item for that slot.
+
+## Changing Encounter Settings
+
+You can change various settings about the encounter and the simulation by changing the options under the _Encounter_ and _Sim_ sections of the **Settings** tab.
+
+![Changing Encounter Settings](https://i.imgur.com/D1d2WCd.png)
+
+You can change to a specific boss you want to fight. This will change the boss' armor and creature type (_Demon_, _Undead_, etc) to match the boss that you selected. If you are unsure about armor values and creature types, we recommend you set this to **_Magtheridon_**.
+
+You may change the minimum and maximum amount of time you would like the encounter to last. These values are in **milliseconds**, so if you want to input 2 minutes, you would have to set it to 12000 (2 minutes * 60 seconds * 1000 milliseconds). Each simulation will then last for a randomly determined amount between the two values you input. You may set the minimum and maximum duration to the same amount to eliminate duration variance.
+
+Lastly, you can change the amount of simulations that are performed by changing the value in the _Simulations_ field. The higher you set this number to, the more simulations will be performed, which will make the results more accurate, but your computer will need more time to complete the total simulation. 10,000 is a good starting point for quickly comparing items and gauging your character's strength, but if you want to compare different items in detail, we recommend you set it to a minimum of 20,000, with 30,000 being recommended.
