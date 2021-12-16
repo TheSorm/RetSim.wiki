@@ -1,4 +1,4 @@
-### Why is X item doing
+### Why is X item not doing as much DPS as it should?
 
 To begin with please read the [Sim Gear DPS Notes](https://github.com/TheSorm/RetSim/wiki/Using-the-Sim#sim-gear-dps-notes) section and make sure none of the notes there apply to your issue.
 
