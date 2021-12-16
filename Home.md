@@ -5,5 +5,6 @@ If you are experiencing an issue, check out our [Known Issues](https://github.co
 If you would like to give us feedback, feel free to do so on the [Pretty Lame Paladin Sheet Discord](https://discord.com/invite/fNjPGdH73R)
 
 There is a dedicated channel for the sim: #sim-discussion
+
 Our names there are Pride and Sulis.
 
