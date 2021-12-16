@@ -14,4 +14,15 @@ Due to inherent World of Warcraft randomness, such as crits and procs, the resul
 
 # Statistics
 
-After you have ran the sim once through the Sim button, 
+After you have ran the sim once through the [Sim button](https://github.com/TheSorm/RetSim/wiki/Using-the-Sim#simulate-current-gear), you can see more details about the simulation's results through the **Statistics** tab on the top left side of your screen.
+
+![Statistics](https://i.imgur.com/Qgkwn29.png)
+
+Here you can see a breakdown of your damage, split into the different abilities your character used, the total amount of damage they did, their crit percentage, the amount of times they were dodged, etc. Furthermore, you can see a detailed combat log, detailing all of the events that took place during the fight, accompanied by their timestamp.
+
+By default, you are seeing the result of the median fight, which yielded the DPS value you see on the bottom left, next to the [Sim button](https://github.com/TheSorm/RetSim/wiki/Using-the-Sim#simulate-current-gear). If you would like to view the results of the simulations that yielded the minimum or maximum DPS, you can select them through the drop-down menus on the top right and middle right of the **Statistics** page.
+
+![Max / Min Logs](https://i.imgur.com/5SNcw1j.png)
+
+# Sim Gear DPS
+
