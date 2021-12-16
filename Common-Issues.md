@@ -6,4 +6,4 @@ But all of our code is on GitHub for everyone to see and compile on their own, s
 
 # Sim Won't Start
 
-That is because you are missing the [WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/), which is needed for running the sim.
+You are most likely missing the [WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/), which is needed for running the sim.
