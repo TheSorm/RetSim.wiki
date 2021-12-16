@@ -1,0 +1,27 @@
+# Installation
+
+You can always grab the latest version of the sim on our [Releases page](https://github.com/TheSorm/RetSim/releases/tag/release).
+
+Scroll down until you get to the "Assets" section, and click on the version appropriate for your operation system.
+
+![Download Link](https://i.imgur.com/rt5mIaz.png)
+
+For most users, this will be the `win-x64` version, which is the only version we currently support. Versions for other systems will come in the future.
+
+![Downloading](https://i.imgur.com/NjClLyp.png)
+
+This will begin downloading the sim to your computer. When the download is done, navigate to the folder you downloaded it to.
+
+![File on computer](https://i.imgur.com/42gLSp7.png)
+
+Next, you will want to right click the file and extract it using your ZIP tool of choice, such as [WinZip](https://www.winzip.com/en/download/winzip/), [WinRAR](https://www.win-rar.com/predownload.html?&L=0), [7Zip](https://www.7-zip.org/download.html) or the Windows unzip tool.
+
+![Unzipping](https://i.imgur.com/9J68ksL.png)
+
+This will unpack the contents of the zip file you downloaded into a folder containing all of the sim's files.
+
+![Sim Folder](https://i.imgur.com/AS0yQ4l.png)
+
+You start the sim by double clicking the `RetSimDesktop` file with the Divine Shield icon.
+
+![Sim](https://i.imgur.com/TctCnQD.png)
