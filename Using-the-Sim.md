@@ -26,3 +26,32 @@ By default, you are seeing the result of the median fight, which yielded the DPS
 
 # Sim Gear DPS
 
+The **Sim Gear DPS** button on the bottom right side of the [Gear tab](https://github.com/TheSorm/RetSim/wiki/Configuring-the-Sim#gear) allows you to easily compare multiple items at the same time.
+
+First of all, by ticking or unticking the checkbox on the top left side of the equipment list, you can quickly select and deselect every item in that slot for comparison.
+
+![Quick Item Select](https://i.imgur.com/LQN3vzv.png)
+
+You can choose individual items to be compared by ticking the checkbox next to their names.
+
+![Selecting / Deselecting Items](https://i.imgur.com/alsIRD4.png)
+
+After you have selected the items you wish to compare, you can press the **Sim Gear DPS** button on the bottom right of the screen to begin the simulation. After it is done, the DPS result of each item will be listed under the _DPS_ column, on the far right side of the screen.
+
+![Item DPS Results](https://i.imgur.com/L1xag6C.png)
+
+Some things to note about this feature:
+
+* This feature works by directly unequipping whichever item you had selected (highlighted in blue) for that slot, and instead running multiple simulations with each selected item. This means that if, for example, you needed the currently equipped item for a blue gem it has socketed in order to activate your meta gem, your meta gem will not be activated if the other items do not also have a blue gem.
+* The sim will run the amount of simulations that you specified in the [Settings tab](https://github.com/TheSorm/RetSim/wiki/Configuring-the-Sim#changing-encounter-settings) for each item. If you set it to 10,000 simulations and selected 8 items, it will run 80,000 simulations total, which may take time.
+* As mentioned in the [Sim button](https://github.com/TheSorm/RetSim/wiki/Using-the-Sim#simulate-current-gear) section, this feature is intended to do detailed comparisons between items. It can give fairly accurate results with at 10,000 simulations, but if you are trying to compare items that are very close in DPS value, you should increase it to at least 20,000 simulations for more accurate results.
+* Trinkets with use effects or procs are unique, meaning if for example you have Dragonspine Trophy selected in the Trinket 1 slot and you attempt to compare it against another trinket in the Trinket 2 slot, its proc effect will not activate twice, and as such it will seem to perform very poorly.
+
+# Stat Weights
+
+The sim can help you get your stat weights for your currently selected gear -- meaning the amount of DPS you get per 1 point of each stat.
+
+In order to use this feature, click the **Stat Weights** tab on the top left side of your screen.
+
+![Stat Weights](https://i.imgur.com/SzDLIwr.png)
+
