@@ -2,7 +2,7 @@
 
 To begin with please read the [Sim Gear DPS Notes](https://github.com/TheSorm/RetSim/wiki/Using-the-Sim#sim-gear-dps-notes) section and make sure none of the notes there apply to your issue.
 
-If the value seems to be very off, please check our [Known Issues](https://github.com/TheSorm/RetSim/wiki/Known-Issues) topic for instructions on how to proceed with reporting the issue.
+If the value seems to be very off, please check our [Known Issues](https://github.com/TheSorm/RetSim/wiki/Known-Issues) for instructions on how to proceed with reporting the issue.
 
 ### Will there be an OSX / Linus version of the sim?
 
