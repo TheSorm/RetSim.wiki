@@ -1,4 +1,6 @@
-If you have encountered an issue that is not listed here, please check that it is not answered in our [Frequently Asked Questions](https://github.com/TheSorm/RetSim/wiki/Frequently-Asked-Questions) topic. If it is not, then check if there is an already open issue for it in our [Issues](https://github.com/TheSorm/RetSim/issues) page. If there is not, feel free to create a new issue, detailing the steps you took in order to get the problem to occur, to help us reproduce it.
+If you have encountered an issue that is not listed here, please check that it is not answered in our [Frequently Asked Questions](https://github.com/TheSorm/RetSim/wiki/Frequently-Asked-Questions).
+
+If it is not, check if there is an already open issue for it in our [Issues](https://github.com/TheSorm/RetSim/issues) page. If there is not, feel free to create a new issue, detailing the steps you took in order to get the problem to occur, to help us reproduce it.
 
 # Version 1.0.0
 
