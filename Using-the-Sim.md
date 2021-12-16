@@ -10,7 +10,7 @@ After you are done [selecting your character's gear](https://github.com/TheSorm/
 
 After the simulation is complete, you will be able to see its results: the average DPS your character did with the given equipment & settings, as well as the minimum and maximum amount of DPS dealt in all of the iterations.
 
-Due to inherent World of Warcraft randomness, such as crits and procs, the results will not always be the same. Generally, you may find that the result  has a range of +/- 2 DPS between uses of the Sim button. That range can be reduced by [increasing the number of simulations](https://github.com/TheSorm/RetSim/wiki/Configuring-the-Sim#changing-encounter-settings) in the **Settings** tab, but the **Sim** button is intended to give you a general DPS value for your current gear -- use the Sim Gear DPS feature for more detailed comparisons.
+Due to inherent World of Warcraft randomness, such as crits and procs, the results will not always be the same. Generally, you may find that the result  has a range of +/- 2 DPS between uses of the Sim button. That range can be reduced by [increasing the number of simulations](https://github.com/TheSorm/RetSim/wiki/Configuring-the-Sim#changing-encounter-settings) in the **Settings** tab, but the **Sim** button is intended to give you a general DPS value for your current gear -- use the [Sim Gear DPS feature](https://github.com/TheSorm/RetSim/wiki/Using-the-Sim#sim-gear-dps) for more detailed comparisons.
 
 # Statistics
 
