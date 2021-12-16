@@ -62,8 +62,8 @@ You can change various settings about the encounter and the simulation by changi
 
 ![Changing Encounter Settings](https://i.imgur.com/D1d2WCd.png)
 
-You can change to a specific boss you want to fight. This will change the boss' armor and creature type (_Demon_, _Undead_, etc) to match the boss that you selected. If you are unsure about armor values and creature types, we recommend you set this to **_Magtheridon_**.
+Here you can change which boss you are fighting, which affects its armor and creature type (_Demon_, _Undead_, etc). If you are unsure about armor values and creature types, we recommend you set this to **_Magtheridon_** (Demon, 7684 armor) as most bosses have similar parameters to him.
 
-You may change the minimum and maximum amount of time you would like the encounter to last. These values are in **milliseconds**, so if you want to input 2 minutes, you would have to set it to 12000 (2 minutes * 60 seconds * 1000 milliseconds). Each simulation will then last for a randomly determined amount between the two values you input. You may set the minimum and maximum duration to the same amount to eliminate duration variance.
+You may also change the minimum and maximum amount of time you would like the encounter to last. These values are in **milliseconds**, so if you want to input 2 minutes, you would have to set it to 12000 (2 minutes * 60 seconds * 1000 milliseconds). Each simulation will then last for a randomly determined amount between the two values you input. You may set the minimum and maximum duration to the same amount to eliminate duration variance.
 
 Lastly, you can change the amount of simulations that are performed by changing the value in the _Simulations_ field. The higher you set this number to, the more simulations will be performed, which will make the results more accurate, but your computer will need more time to complete the total simulation. 10,000 is a good starting point for quickly comparing items and gauging your character's strength, but if you want to compare different items in detail, we recommend you set it to a minimum of 20,000, with 30,000 being recommended.
