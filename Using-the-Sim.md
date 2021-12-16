@@ -40,7 +40,7 @@ After you have selected the items you wish to compare, you can press the **Sim G
 
 ![Item DPS Results](https://i.imgur.com/L1xag6C.png)
 
-Some things to note about this feature:
+### Sim Gear DPS Notes
 
 * This feature works by directly unequipping whichever item you had selected (highlighted in blue) for that slot, and instead running multiple simulations with each selected item. This means that if, for example, you needed the currently equipped item for a blue gem it has socketed in order to activate your meta gem, your meta gem will not be activated if the other items do not also have a blue gem.
 * The sim will run the amount of simulations that you specified in the [Settings tab](https://github.com/TheSorm/RetSim/wiki/Configuring-the-Sim#changing-encounter-settings) for each item. If you set it to 10,000 simulations and selected 8 items, it will run 80,000 simulations total, which may take time.
@@ -65,7 +65,7 @@ After you have selected the stats you want to generate weights for, click the **
 
 The DPS Delta column shows how much DPS your character gained by having +1 in that stat. The Stat / DPS column shows how much of that stat it takes to gain 1 DPS.
 
-Some things to note about this feature: 
+### Stat Weights Notes
 
 * This feature works by running a test simulation to calculate your base damage. Then, for each stat you have selected, it repeats the same simulation as if you had a certain bonus amount to that stat.
 * The sim will run the amount of simulations that you specified in the [Settings tab](https://github.com/TheSorm/RetSim/wiki/Configuring-the-Sim#changing-encounter-settings) for each stat. If you set it to 10,000 simulations and selected 8 stats, it will run 80,000 simulations total, which may take time.
