@@ -1,4 +1,4 @@
-### My anti-virus is warning me about your program
+### Why is my anti-virus warning me about your program?
 
 When you first run the sim, your anti-virus might pop up to warn you about it. That is because we're just 2 dudes working on this, we don't really have the cash to buy a certificate that would mark the sim as "certified software".
 
