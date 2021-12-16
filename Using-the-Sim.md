@@ -49,7 +49,7 @@ After you have selected the items you wish to compare, you can press the **Sim G
 
 # Stat Weights
 
-The sim can help you get your stat weights for your currently selected gear -- meaning the relative value of each stat.
+The sim can help you get your stat weights for your currently selected gear -- meaning the relative value of each stat. You may have also heard of stat weights referred to as "Equivalency Points" or EPs, frequently in addons or services like Pawn and [SeventyUpgrades](https://seventyupgrades.com/).
 
 In order to use this feature, click the **Stat Weights** tab on the top left side of your screen.
 
