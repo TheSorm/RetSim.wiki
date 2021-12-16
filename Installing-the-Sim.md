@@ -12,7 +12,7 @@ For most users, this will be the `win-x64` version, which is the only version we
 
 This will begin downloading the sim to your computer. When the download is done, navigate to the folder you downloaded it to.
 
-![File on computer](https://i.imgur.com/42gLSp7.png)
+![File on computer](https://i.imgur.com/zkRMD8S.png)
 
 Next, you will want to right click the file and extract it using your ZIP tool of choice, such as [WinZip](https://www.winzip.com/en/download/winzip/), [WinRAR](https://www.win-rar.com/predownload.html?&L=0), [7Zip](https://www.7-zip.org/download.html) or the Windows unzip tool.
 
